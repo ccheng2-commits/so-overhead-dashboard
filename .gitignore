@@ -1,0 +1,32 @@
+# Secrets
+.env
+*.env
+
+# Calibration / runtime artifacts
+calibration_result.jpg
+birdseye_fusion.jpg
+birdseye_ground.jpg
+debug_match_*.jpg
+cam_*_rgb.png
+cam_*_rgb.jpg
+cam_*_depth.npy
+snapshot_*.jpg
+three_cameras.jpg
+6markers.jpg
+3cam_*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local model / driver caches
+.depthai/
+.depthai_cached_models/
+*.blob
